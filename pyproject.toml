@@ -22,7 +22,7 @@ dev = [
     "ruff>=0.17.6,<1.0.0",
     "mypy>=2.4,<3.0.0",
     "prek>=0.5.11,<1.0.0",
-    "types-pyinstaller>=6.22.1.20260827",
+    "types-pyinstaller>=6.22.1.20261122",
 ]
 
 [tool.uv]
