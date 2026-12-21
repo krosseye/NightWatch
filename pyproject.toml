@@ -20,7 +20,7 @@ build-backend = "uv_build"
 build = ["pyinstaller>=6.22.3"]
 dev = [
     "ruff>=0.17.6,<1.0.0",
-    "mypy>=2.4,<3.0.0",
+    "mypy>=2.5.0,<3.0.0",
     "prek>=0.6.1,<1.0.0",
     "types-pyinstaller>=6.22.1.20261122",
 ]
